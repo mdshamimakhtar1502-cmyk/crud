@@ -25,8 +25,8 @@ SECRET_KEY = 'django-insecure-u7if^%$!s8ufe=k13-^i%jwq(-qozjun!2m*wa=r-*8vm&uu_$
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False #True
 
-ALLOWED_HOSTS = ['localhost','127.0.0.1']
-CSRF_TRUSTED_ORIGINS = []
+ALLOWED_HOSTS = ["crud-mp6g.onrender.com",'localhost','127.0.0.1']
+CSRF_TRUSTED_ORIGINS = ["https://crud-mp6g.onrender.com"]
 
 
 # Application definition
